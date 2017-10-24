@@ -59,7 +59,7 @@ Place those files in the client itself or create another folder inside the commo
  -  ICrud: Foundation of the manager classes. Most of the managers inherit this interface as a way to create standard data access functions across applications.
  
   
-  					Delete(INode n, bool purge = false)
+  		    Delete(INode n, bool purge = false)
                             purge = false. The records Deleted flag is set to true.
                             purge = true. The record is removed from the database table.
 
